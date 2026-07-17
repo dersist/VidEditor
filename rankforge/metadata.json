@@ -1,0 +1,6 @@
+{
+  "name": "RankForge",
+  "description": "A single-purpose desktop video creator designed exclusively for compiling ranking videos for YouTube Shorts, TikTok, and Instagram Reels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
